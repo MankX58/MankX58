@@ -1,4 +1,4 @@
-<a href="https://portafolio-manugv.vercel.app"><img src="assets/hero.svg" width="100%" alt="Terminal: Manuel Gutiérrez Villegas, desarrollador web full-stack en Medellín, con Mi Semestre, Ésman Parfum y Blissens en producción."></a>
+<a href="https://portafolio-manugv.vercel.app"><img src="assets/hero.svg?v=2" width="100%" alt="Terminal: Manuel Gutiérrez Villegas, desarrollador web full-stack en Medellín, con Mi Semestre, Ésman Parfum y Blissens en producción."></a>
 
 <p align="center">
   <a href="https://portafolio-manugv.vercel.app"><b>portafolio</b></a> &nbsp;·&nbsp;
