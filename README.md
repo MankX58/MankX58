@@ -11,7 +11,7 @@ Empecé en 2021 con una calculadora de *“tu peso en otros planetas”*. Hoy ha
 
 Estudio Ingeniería de Sistemas en la Universidad de Medellín, soy monitor de programación en Python y busco mi **primera práctica o un rol junior**.
 
-<sub>🇬🇧 Full-stack web developer from Medellín, Colombia. I ship apps that real people use · React, Next.js, TypeScript, Node.js, PostgreSQL · English B2.</sub>
+<sub><b>EN ·</b> Full-stack web developer from Medellín, Colombia. I ship apps that real people use · React, Next.js, TypeScript, Node.js, PostgreSQL · English B2.</sub>
 
 ## ▲ En producción
 
@@ -20,10 +20,10 @@ Estudio Ingeniería de Sistemas en la Universidad de Medellín, soy monitor de p
 **Lo más difícil:** leer en el navegador el PDF de oferta académica de la universidad y buscar combinaciones de grupos sin cruces según lo que pide cada estudiante: sin huecos, sin madrugar, con días libres.
 &nbsp;→ [abrir la app](https://gestion-universitaria-fikx.vercel.app) · [código](https://github.com/manelguvi300-max/student-planner-and-grades)
 
-<a href="https://velare-red.vercel.app"><img src="assets/esman-parfum.svg" width="100%" alt="Ésman Parfum: tienda en línea con panel de administración"></a>
+<a href="https://esmanparfum.vercel.app"><img src="assets/esman-parfum.svg" width="100%" alt="Ésman Parfum: tienda en línea con panel de administración"></a>
 
 **Lo más difícil:** que la plata y el inventario cuadren siempre. Pagos con Wompi (tarjeta, PSE, Nequi), pedidos, caja, compras y gastos, con pruebas automatizadas sobre la lógica de dinero e inventario.
-&nbsp;→ [ver la tienda](https://velare-red.vercel.app) · [código](https://github.com/MankX58/esmanparfum)
+&nbsp;→ [ver la tienda](https://esmanparfum.vercel.app) · [código](https://github.com/MankX58/esmanparfum)
 
 <a href="https://blissens-flow.vercel.app"><img src="assets/blissens.svg" width="100%" alt="Blissens: panel de retención de pacientes"></a>
 
