@@ -15,10 +15,10 @@ Estudio Ingeniería de Sistemas en la Universidad de Medellín, soy monitor de p
 
 ## ▲ En producción
 
-<a href="https://gestion-universitaria-fikx.vercel.app"><img src="assets/mi-semestre.svg" width="100%" alt="Mi Semestre: planner universitario"></a>
+<a href="https://misemestre.vercel.app"><img src="assets/mi-semestre.svg" width="100%" alt="Mi Semestre: planner universitario"></a>
 
 **Lo más difícil:** leer en el navegador el PDF de oferta académica de la universidad y buscar combinaciones de grupos sin cruces según lo que pide cada estudiante: sin huecos, sin madrugar, con días libres.
-&nbsp;→ [abrir la app](https://gestion-universitaria-fikx.vercel.app) · [código](https://github.com/manelguvi300-max/student-planner-and-grades)
+&nbsp;→ [abrir la app](https://misemestre.vercel.app) · [código](https://github.com/manelguvi300-max/student-planner-and-grades)
 
 <a href="https://esmanparfum.vercel.app"><img src="assets/esman-parfum.svg" width="100%" alt="Ésman Parfum: tienda en línea con panel de administración"></a>
 
